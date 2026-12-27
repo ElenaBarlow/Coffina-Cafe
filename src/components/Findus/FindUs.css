@@ -1,0 +1,45 @@
+.lemonade-container {
+  position: relative;
+}
+
+.map-lemonade-wrapper {
+  position: relative;
+  width: 50%;
+  max-width: 100%;
+  margin-top: 2rem;
+}
+
+.googlemap {
+  width: 100%;
+  height: 600px;
+  position: relative;
+  z-index: 2;
+}
+
+.lemonade {
+  width: 100%;
+  height: 600px;
+  object-fit: cover;
+  z-index: 1;
+  border-radius: 1rem;
+}
+
+@media screen and (max-width: 990px) {
+  .map-lemonade-wrapper {
+    width: 70%;
+  }
+
+  .googlemap, .lemonade {
+    height: 400px;
+  }
+}
+
+@media screen and (max-width: 650px) {
+  .map-lemonade-wrapper {
+    width: 100%;
+  }
+
+  .googlemap, .lemonade {
+    height: 300px;
+  }
+}

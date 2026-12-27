@@ -1,0 +1,142 @@
+.app__specialMenu {
+  flex-direction: column;
+  background: var(--color-black);
+}
+
+.app__specialMenu-title {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.app__specialMenu-menu {
+  width: 100%;
+  margin: 2rem 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: row;
+}
+
+.app__specialMenu-menu_heading {
+  font-family: var(--font-base);
+  font-weight: 600;
+  font-size: 4.5rem;
+  line-height: 5.8rem;
+  letter-spacing: 0.04em;
+  color: var(--color-white);
+}
+
+.app__specialMenu-menu_items,
+.app__specialMenu-menu_cocktails,
+.app__specialMenu-menu_drinks,
+.app__specialMenu-menu_food {
+  flex: 1;
+  width: 100%;
+  flex-direction: column;
+}
+
+.app__specialMenu-menu_img {
+  width: 41rem;
+  margin: 0 2rem;
+  
+}
+
+.app__specialMenu-menu_img img {
+  width: 100%;
+  height: auto;
+  border-radius: 1rem;
+}
+
+.app__specialMenu_menu_items {
+  display: flex;
+  flex-direction: column;
+
+  margin: 2rem 0;
+  width: 100%;
+} 
+
+.menu-seemore-menu {
+  width: 100%;
+  margin: 1rem 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: row;
+}
+
+
+.menu-seemore_overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: var(--color-black);
+  transition: .5s ease;
+  flex-direction: column;
+  z-index: 5; 
+  
+} 
+
+.menu-seemore_overlay .overlay__close {
+    font-size: 2.7rem;
+    color: var(--color-golden);
+    cursor: pointer;
+    position: absolute;
+    top: 8rem;
+    
+} 
+
+.app__specialMenu-menu_heading2 {
+  font-family: var(--font-base);
+  font-weight: 600;
+  font-size: 4rem;
+  margin-top: 2rem;
+  line-height: 3.05rem;
+  letter-spacing: 0.04em;
+  color: var(--color-white);
+}
+
+.app__specialMenu_menu_items2 {
+  display: flex;
+  flex-direction: column;
+
+  margin: 0.3rem;
+  width: 50%;
+} 
+
+
+
+@media screen and (min-width: 2000px) {
+  .app__specialMenu-menu_img {
+      width: 6.5rem;
+  }
+
+  .app__specialMenu-menu_img img {
+      height: 9.2rem;
+  }
+}
+
+@media screen and (max-width: 1150px) {
+  .app__specialMenu-menu {
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+  }
+
+  .app__specialMenu-menu_img {
+      margin: 3rem 0;
+  }
+}
+
+@media screen and (max-width: 650px) {
+  .app__specialMenu-menu_img {
+      width: 100%;
+  }
+
+  .app__specialMenu-menu_heading {
+      font-size: 3.5rem;
+      line-height: 4.8rem;
+  }
+}
