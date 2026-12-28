@@ -2,6 +2,7 @@ import React from 'react';
 import { BsInstagram, BsArrowLeftShort, BsArrowRightShort } from 'react-icons/bs';
 import SubHeading from '../SubHeading/SubHeading';
 import images from '../../assets/images';
+import { cafeInfo } from '../../content';
 import './Gallery.css';
 
 const Gallery = () => {
@@ -28,9 +29,17 @@ const Gallery = () => {
       <div className="app__gallery-images">
         <div className="app__gallery-images_container" ref={scrollRef}>
           {[images.gallery01, images.gallery02, images.gallery03, images.gallery04].map((image, index) => (
-            <div className="app__gallery-images_card flex__center" key={`gallery_image-${index + 1}`}>
-              <img src={image} alt="gallery_image" />
-              <BsInstagram className="gallery__image-icon" />
+            <div className="app__gallery-images_card flex__center" key={`gallery-photo-${index + 1}`}>
+              <img src={image} alt={`Coffina Cafe gallery photo ${index + 1}`} />
+              <a
+                className="gallery__image-icon"
+                href={cafeInfo.social.instagram}
+                target="_blank"
+                rel="noreferrer"
+                aria-label="Coffina Cafe on Instagram"
+              >
+                <BsInstagram />
+              </a>
             </div>
           ))}
         </div>

@@ -1,163 +1,113 @@
-
-
 const coffees = [
   {
     title: 'Moka',
-    price: '$2.00',
-    tags: 'IT | Medium',
+    price: '$4.75',
+    tags: 'Ethiopia | Dark',
   },
   {
-    title: 'Turkish',
-    price: '$2.50',
-    tags: 'TURK | Medium',
+    title: 'Turkish Coffee',
+    price: '$5.00',
+    tags: 'Brazil | Dark',
   },
   {
     title: 'Latte',
-    price: '$1.50',
-    tags: 'IT | Medium',
+    price: '$5.25',
+    tags: 'Colombia | Medium',
   },
   {
-    title: 'Café cubano',
-    price: '$2.50',
-    tags: 'CU | Medium',
+    title: 'Vietnamese Egg Coffee',
+    price: '$5.75',
+    tags: 'Vietnam | Dark',
   },
   {
-    title: 'Egg Coffee',
-    price: '$3.00',
-    tags: 'VIET | Medium',
+    title: 'Espresso',
+    price: '$4.25',
+    tags: 'Italy | Dark',
   },
-]; 
+];
 
 const drinks = [
   {
-    title: 'Moka',
-    price: '$2.00',
-    tags: 'IT | Medium',
+    title: 'Orange Juice',
+    price: '$6.00',
+    tags: 'Freshly squeezed | Cold',
   },
   {
-    title: 'Turkish',
-    price: '$2.50',
-    tags: 'TURK | Medium',
+    title: 'Pineapple Juice',
+    price: '$6.25',
+    tags: 'Freshly pressed | Cold',
   },
   {
-    title: 'Latte',
-    price: '$1.50',
-    tags: 'IT | Medium',
+    title: 'Mango Juice',
+    price: '$6.50',
+    tags: 'Freshly blended | Cold',
   },
   {
-    title: 'Café cubano',
-    price: '$2.50',
-    tags: 'CU | Medium',
+    title: 'Guava Juice',
+    price: '$6.50',
+    tags: 'Freshly pressed | Cold',
   },
   {
-    title: 'Egg Coffee',
-    price: '$3.00',
-    tags: 'VIET | Medium',
-  },
-  
-  {
-    title: 'Orange',
-    price: '$1.20',
-    tags: 'SP | 15ML',
-  },
-  {
-    title: 'Pineapple',
-    price: '$1.20',
-    tags: 'COS | 20ML',
-  },
-  {
-    title: 'Mango',
-    price: '$1.50',
-    tags: 'EG | 20ML',
-  },
-  {
-    title: 'Guava',
-    price: '$1.70',
-    tags: 'SUD | 20ML',
-  },
-  {
-    title: 'Grape',
-    price: '$1.20',
-    tags: 'NETH | 10ML',
+    title: 'Grape Juice',
+    price: '$5.75',
+    tags: 'Chilled | Cold',
   },
 ];
 
 const desserts = [
   {
     title: 'Victoria Sponge',
-    price: '$3.50',
-    tags: 'Cake | 1 Slice',
+    price: '$5.75',
+    tags: 'Cake | 1 slice',
   },
   {
-    title: "Scone",
-    price: '$1.00',
-    tags: 'Pastry | 1 Scone',
+    title: 'Scone',
+    price: '$4.25',
+    tags: 'Pastry | 1 scone',
   },
   {
-    title: 'Yule Cake',
-    price: '$3.00',
-    tags: 'Cake | 1 Slice',
+    title: 'Yule Log Cake',
+    price: '$6.25',
+    tags: 'Cake | 1 slice',
   },
   {
-    title: 'Choc Chip Cookie',
-    price: '$1.00',
-    tags: 'Cookie | 1 Cookie',
+    title: 'Chocolate Chip Cookie',
+    price: '$3.75',
+    tags: 'Cookie | 1 cookie',
   },
   {
     title: 'Coconut Doughnut',
-    price: '$2.00',
-    tags: 'Doughnut | 1 Doughnut',
-  },
-]; 
-
-const food = [
-  {
-    title: 'Victoria Sponge',
-    price: '$3.50',
-    tags: 'Cake | 1 Slice',
-  },
-  {
-    title: "Scone",
-    price: '$1.00',
-    tags: 'Pastry | 1 Scone',
-  },
-  {
-    title: 'Yule Cake',
-    price: '$3.00',
-    tags: 'Cake | 1 Slice',
-  },
-  {
-    title: 'Choc Chip Cookie',
-    price: '$1.00',
-    tags: 'Cookie | 1 Cookie',
-  },
-  {
-    title: 'Pizza',
-    price: '$1.50',
-    tags: 'Pizza | 1 Slice',
-  },
-  {
-    title: 'Apple',
-    price: '$0.50',
-    tags: 'Fruit | 1 Apple',
-  },
-  {
-    title: 'Banana',
-    price: '$0.50',
-    tags: 'Fruit | 1 Banana',
-  },
-  {
-    title: 'Fruit salad',
-    price: '$2.00',
-    tags: 'Fruit | 1 Fruit Salad',
-  },
-  {
-    title: 'Cadbury chocolate',
-    price: '$1.30',
-    tags: 'Chocolate | 1 Chocolate bar',
+    price: '$4.50',
+    tags: 'Doughnut | 1 doughnut',
   },
 ];
 
-
+const food = [
+  {
+    title: 'Caprese Panini',
+    price: '$11.75',
+    tags: 'Vegetarian | 1 panini',
+  },
+  {
+    title: 'Avocado Toast',
+    price: '$9.50',
+    tags: 'Sourdough | 2 slices',
+  },
+  {
+    title: 'Spinach & Feta Croissant',
+    price: '$8.75',
+    tags: 'Savoury pastry | 1 croissant',
+  },
+  {
+    title: 'Mushroom Quiche',
+    price: '$10.25',
+    tags: 'Vegetarian | 1 slice',
+  },
+  {
+    title: 'Tomato Basil Pizza',
+    price: '$8.50',
+    tags: 'Vegetarian | 1 slice',
+  },
+];
 
 export default { coffees, drinks, desserts, food };

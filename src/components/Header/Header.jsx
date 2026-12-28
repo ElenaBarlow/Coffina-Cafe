@@ -11,11 +11,11 @@ const Header = () => (
       <p className='p__opensans' style={{ margin: '2rem 0'}}>
       Find your new favourite coffee from different selections all over the world!
       </p> 
-      <a href="#menu"><button type='button' className='custom__button' id='#menu'>Explore Menu</button></a>
+      <a href="#menu"><button type='button' className='custom__button'>Explore Menu</button></a>
     </div> 
 
     <div className='app__wrapper_img'>
-      <img src={images.welcome} alt='header img' />
+      <img src={images.welcome} alt='Coffee, flowers, and a cookie on a cafe table' />
     </div>
   </div>
 );

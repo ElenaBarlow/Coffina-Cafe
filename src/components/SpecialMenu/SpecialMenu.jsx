@@ -26,7 +26,7 @@ const SpecialMenu = () => {
       </div>
 
       <div className="app__specialMenu-menu_img">
-        <img src={images.menu} alt="menu__img" />
+        <img src={images.menu} alt="Coffee and desserts at Coffina Cafe" />
       </div>
 
       <div className="app__specialMenu-menu_cocktails  flex__center">

@@ -1,38 +1,40 @@
 import React from 'react';
 import { FiFacebook, FiTwitter, FiInstagram } from 'react-icons/fi';
-// import { FooterOverlay, Newsletter } from '../../components';
 import FooterOverlay from './FooterOverlay';
-import Newsletter from './Newsletter';
+import { cafeInfo } from '../../content';
 import './Footer.css';
 
 const Footer = () => (
-  <div className="app__footer section__padding" id="login">
+  <div className="app__footer section__padding">
     <FooterOverlay />
-    <Newsletter />
 
     <div className="app__footer-links">
       <div className="app__footer-links_contact" id='contact'>
         <h1 className="app__footer-headtext">Contact Us</h1>
-        <p className="p__opensans">Broadway, New York City, NY 10036</p>
-        <p className="p__opensans">+1 212-344-1230</p>
-        <p className="p__opensans">+1 212-555-1230</p>
+        <p className="p__opensans">{cafeInfo.address}</p>
+        <p className="p__opensans">{cafeInfo.phone}</p>
       </div>
 
       <div className="app__footer-links_logo">
         <p className="p__opensans">&quot;Start the morning right with a warm cup of coffee&quot;</p>
         <div className="app__footer-links_icons">
-          <FiFacebook />
-          <FiTwitter />
-          <FiInstagram />
+          <a href={cafeInfo.social.facebook} target="_blank" rel="noreferrer" aria-label="Coffina Cafe on Facebook">
+            <FiFacebook />
+          </a>
+          <a href={cafeInfo.social.twitter} target="_blank" rel="noreferrer" aria-label="Coffina Cafe on Twitter">
+            <FiTwitter />
+          </a>
+          <a href={cafeInfo.social.instagram} target="_blank" rel="noreferrer" aria-label="Coffina Cafe on Instagram">
+            <FiInstagram />
+          </a>
         </div>
       </div>
 
       <div className="app__footer-links_work">
         <h1 className="app__footer-headtext">Working Hours</h1>
-        <p className="p__opensans">Monday-Friday:</p>
-        <p className="p__opensans">08:00 am - 12:00 am</p>
-        <p className="p__opensans">Saturday-Sunday:</p>
-        <p className="p__opensans">07:00 am - 11:00 pm</p>
+        {cafeInfo.hours.map((hours) => (
+          <p className="p__opensans" key={hours}>{hours}</p>
+        ))}
       </div>
     </div>
 
