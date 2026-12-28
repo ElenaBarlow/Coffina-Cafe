@@ -1,0 +1,118 @@
+.app__newsletter {
+    width: 100%;
+    max-width: 82rem;
+    box-sizing: border-box;
+    margin-top: 4rem;
+    padding: 2rem 4rem;
+    border: 0.1rem solid var(--color-golden);
+    background: var(--color-black);
+}
+
+.app__newsletter-heading {
+    text-align: center;
+}
+
+.app__newsletter-form {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.app__newsletter-field {
+    flex: 1;
+    min-width: 0;
+}
+
+.app__newsletter-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.app__newsletter-field input {
+    width: 100%;
+    min-height: 4.3rem;
+    box-sizing: border-box;
+    border: 0.1rem solid var(--color-golden);
+    border-radius: 0.5rem;
+    padding: 0.75rem 1rem;
+    background: var(--color-black);
+    color: var(--color-white);
+    font-family: var(--font-base);
+    font-size: 1.6rem;
+}
+
+.app__newsletter-field input::placeholder {
+    color: var(--color-grey);
+    opacity: 1;
+}
+
+.app__newsletter-field input:focus {
+    outline: 0.2rem solid var(--color-golden);
+    outline-offset: 0.2rem;
+}
+
+.app__newsletter-field input[aria-invalid='true'] {
+    border-color: #ff9d9d;
+}
+
+.app__newsletter-error {
+    margin: 0.75rem 0 0;
+    color: #ff9d9d;
+    font-family: var(--font-base);
+    font-size: 1.4rem;
+    line-height: 1.5;
+    text-align: left;
+}
+
+.app__newsletter-form .custom__button {
+    flex-shrink: 0;
+    min-height: 4.3rem;
+}
+
+.app__newsletter-form .custom__button:disabled {
+    cursor: wait;
+    opacity: 0.7;
+}
+
+.app__newsletter-success {
+    display: flex;
+    justify-content: center;
+    margin-top: 3rem;
+    text-align: center;
+}
+
+@media screen and (max-width: 650px) {
+    .app__newsletter {
+        margin-top: 2rem;
+        padding: 2rem;
+    }
+
+    .app__newsletter-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .app__newsletter-form .custom__button {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    .app__newsletter {
+        padding: 2rem 1.5rem;
+    }
+
+    .app__newsletter .headtext__cormorant {
+        font-size: 3.6rem;
+        line-height: 5rem;
+    }
+}

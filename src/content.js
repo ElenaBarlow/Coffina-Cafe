@@ -11,4 +11,15 @@ export const cafeInfo = {
     twitter: 'https://twitter.com/coffinacafe',
     instagram: 'https://www.instagram.com/coffinacafe/',
   },
+  newsletter: {
+    eyebrow: 'Newsletter',
+    heading: 'Subscribe to our newsletter',
+    description: 'Seasonal drinks, fresh desserts, and cafe news in your inbox.',
+    emailLabel: 'Email address',
+    emailPlaceholder: 'Enter your email address',
+    submit: 'Subscribe',
+    submitting: 'Subscribing...',
+    invalidEmail: 'Enter a valid email address.',
+    success: "Thanks, you're on the list.",
+  },
 };
