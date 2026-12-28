@@ -22,7 +22,7 @@ html {
 }
 
 .app__bg {
-  background: url('./assets/bg.png');
+  background: url('./assets/bg.webp');
   background-position: center;
   background-size: cover;
   background-repeat: repeat;
@@ -62,6 +62,7 @@ html {
 
 .app__wrapper_img img {
   width: 85%;
+  height: auto;
   margin-top: 7rem;
   border-radius: 1rem;
 }

@@ -10,7 +10,8 @@
 }
 
 .coffina-logo {
-    max-height: 10rem; 
+    width: auto;
+    height: 10rem;
     display: flex;
     align-items: center;
     margin-left: 2rem;

@@ -9,7 +9,7 @@ const Navbar = () => {
   return (
     <nav className="navbar">
      <span >
-       <img className='coffina-logo' src={images.coffina} alt="coffina-logo" />
+       <img className='coffina-logo' src={images.coffina} alt="coffina-logo" width={246} height={231} decoding="async" />
       </span> 
       <ul className="navbar-links">
         <li><a href="#home">Home</a></li>

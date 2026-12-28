@@ -26,7 +26,16 @@ const SpecialMenu = () => {
       </div>
 
       <div className="app__specialMenu-menu_img">
-        <img src={images.menu} alt="Coffee and desserts at Coffina Cafe" />
+        <img
+            src={images.menu700}
+          srcSet={`${images.menu700} 700w, ${images.menu1220} 1220w`}
+          sizes="(max-width: 650px) calc(100vw - 40px), 410px"
+          width={700}
+          height={1026}
+          loading="lazy"
+          decoding="async"
+          alt="Coffee and desserts at Coffina Cafe"
+      />
       </div>
 
       <div className="app__specialMenu-menu_cocktails  flex__center">

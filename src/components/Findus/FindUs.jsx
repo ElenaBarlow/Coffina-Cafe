@@ -38,7 +38,17 @@ const FindUs = () => {
             src={mapUrl}
           />
         ) : (
-          <img className="lemonade" src={images.lemonade} alt="A cold lime drink with fresh lime slices"/>
+          <img
+            className="lemonade"
+            src={images.lemonade774}
+            srcSet={`${images.lemonade774} 774w, ${images.lemonade967} 967w`}
+            sizes="(max-width: 650px) calc(100vw - 40px), (max-width: 990px) 70vw, 46vw"
+            width={774}
+            height={600}
+            loading="lazy"
+            decoding="async"
+            alt="A cold lime drink with fresh lime slices"
+          />
         )}
       </div>
     </div>
