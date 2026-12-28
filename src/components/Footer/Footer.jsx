@@ -1,13 +1,14 @@
-import React from 'react';
 import { FiFacebook, FiTwitter, FiInstagram } from 'react-icons/fi';
-import FooterOverlay from './FooterOverlay';
 import Newsletter from './Newsletter';
 import { cafeInfo } from '../../content';
 import './Footer.css';
 
 const Footer = () => (
   <footer className="app__footer section__padding">
-    <FooterOverlay />
+    <div className="app__footerOverlay">
+      <div className="app__footerOverlay-black" />
+      <div className="app__footerOverlay-img app__bg" />
+    </div>
     <Newsletter />
 
     <div className="app__footer-links">

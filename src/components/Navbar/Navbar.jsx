@@ -2,9 +2,8 @@ import React from 'react';
 import { GiHamburgerMenu } from 'react-icons/gi';
 import { MdOutlineRestaurantMenu } from 'react-icons/md';
 import images from '../../assets/images';
+import { trapFocus } from '../../utils/focusTrap';
 import './Navbar.css';
-
-const focusableSelector = 'a[href], button:not([disabled])';
 
 const Navbar = () => {
   const [toggleMenu, setToggleMenu] = React.useState(false);
@@ -44,20 +43,7 @@ const Navbar = () => {
       const overlay = overlayRef.current;
       if (!overlay) return;
 
-      const focusable = Array.from(overlay.querySelectorAll(focusableSelector));
-      if (!focusable.length) return;
-
-      const first = focusable[0];
-      const last = focusable[focusable.length - 1];
-      const activeElement = document.activeElement;
-
-      if (event.shiftKey && (activeElement === first || !overlay.contains(activeElement))) {
-        event.preventDefault();
-        last.focus();
-      } else if (!event.shiftKey && (activeElement === last || !overlay.contains(activeElement))) {
-        event.preventDefault();
-        first.focus();
-      }
+      trapFocus(event, overlay);
     };
 
     document.addEventListener('keydown', handleKeyDown);

@@ -56,6 +56,10 @@
   width: 100%;
 } 
 
+.menu-seemore-button-wrapper {
+  margin-top: 1.5rem;
+}
+
 .menu-seemore-menu {
   width: 100%;
   margin: 1rem 0;

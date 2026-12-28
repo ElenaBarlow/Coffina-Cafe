@@ -21,6 +21,14 @@
     min-width: 0;
 } 
 
+.app__menuitem-name .p__cormorant {
+    color: var(--color-golden);
+}
+
+.app__menuitem-sub .p__opensans {
+    color: var(--color-grey);
+}
+
 .app__menuitem-dash {
     width: 9rem;
     height: 0.1rem;

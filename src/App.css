@@ -15,6 +15,10 @@ html {
   scroll-margin-top: calc(var(--navbar-height) + 1rem);
 }
 
+.app__subheading {
+  margin-bottom: 1rem;
+}
+
 .flex__center {
   display: flex;
   justify-content: center;
@@ -129,10 +133,6 @@ html {
   .headtext__cormorant {
     font-size: 15rem;
     line-height: 21rem;
-  }
-
-  .spoon__img {
-    width: 8rem;
   }
 }
 

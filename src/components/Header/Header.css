@@ -14,17 +14,6 @@
     font-size: 9rem;
 }
 
-.app__wrapper_info {
-    flex: 1;
-    width: 100%;
-    display: flex;
-    justify-content: center;
-    align-items: flex-start;
-    flex-direction: column;
-  }
-
-
-
 @media screen and (min-width: 2000px) {
     .header-h1 {
         
@@ -70,6 +59,10 @@
         font-size: 4.4rem;
         line-height: 6.2rem;
     }
+}
+
+.hero__description {
+    margin: 2rem 0;
 }
 
 .hero__menu-link {

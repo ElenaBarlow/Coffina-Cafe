@@ -1,9 +1,5 @@
-import React from 'react';
-
-
-
 const SubHeading = ({ title }) => (
-  <div style={{ marginBottom: '1rem'}}>
+  <div className="app__subheading">
     <p className='p__cormorant'>{title}</p>
     
   </div>

@@ -20,6 +20,11 @@
     padding-right: 2rem;
 }
 
+.app__gallery-description {
+  color: var(--color-grey);
+  margin-top: 2rem;
+}
+
 .app__gallery-content button {
     margin-top: 1rem;
 }
@@ -74,10 +79,6 @@
 
 .app__gallery-images_card:hover img {
     opacity: 0.35;
-} 
-
-.app__gallery-images_card:hover .app__gallery-image-icon {
-    opacity: 1;
 } 
 
 .app__gallery-images_arrows {

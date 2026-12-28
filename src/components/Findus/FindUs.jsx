@@ -12,15 +12,15 @@ const FindUs = () => {
     <section className="app__bg app__wrapper section__padding lemonade-container" aria-labelledby="find-us-heading">
       <div className="app__wrapper_info">
         <SubHeading title="Contact" />
-        <h2 className="headtext__cormorant" id="find-us-heading" style={{ marginBottom: '3rem' }}>Find Us</h2>
+        <h2 className="headtext__cormorant" id="find-us-heading">Find Us</h2>
         <div className="app__wrapper-content">
           <p className="p__opensans">{cafeInfo.address}</p>
-          <p className="p__cormorant" style={{ color: '#DCCA87', margin: '2rem 0' }}>Opening Hours</p>
+          <p className="p__cormorant find-us-hours-heading">Opening Hours</p>
           {cafeInfo.hours.map((hours) => (
             <p className="p__opensans" key={hours}>{hours}</p>
           ))}
         </div>
-        <button onClick={() => setToggleMenu(!toggleMenu)} className='custom__button map-button' style={{marginTop: '2rem'}} >
+        <button onClick={() => setToggleMenu(!toggleMenu)} className='custom__button map-button'>
           {toggleMenu ? "Hide Map" : "Visit Us"}
         </button>
       </div>

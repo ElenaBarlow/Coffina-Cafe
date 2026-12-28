@@ -1,12 +1,11 @@
 import React from 'react';
 import { MdClose } from 'react-icons/md';
 import SubHeading from '../SubHeading/SubHeading';
-import MenuItem from '../SpecialMenu/Menuitems/MenuItem'
-import data from '../SpecialMenu/data';
+import MenuItem from './Menuitems/MenuItem'
+import data from './data';
 import images from '../../assets/images';
+import { trapFocus } from '../../utils/focusTrap';
 import './SpecialMenu.css';
-
-const focusableSelector = 'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
 
 const SpecialMenu = () => {
   const [toggleMenu, setToggleMenu] = React.useState(false);
@@ -53,22 +52,7 @@ const SpecialMenu = () => {
 
       if (event.key !== 'Tab') return;
 
-      if (!overlay) return;
-
-      const focusable = Array.from(overlay.querySelectorAll(focusableSelector));
-      if (!focusable.length) return;
-
-      const first = focusable[0];
-      const last = focusable[focusable.length - 1];
-      const activeElement = document.activeElement;
-
-      if (event.shiftKey && (activeElement === first || !overlay.contains(activeElement))) {
-        event.preventDefault();
-        last.focus();
-      } else if (!event.shiftKey && (activeElement === last || !overlay.contains(activeElement))) {
-        event.preventDefault();
-        first.focus();
-      }
+      trapFocus(event, overlay);
     };
 
     document.addEventListener('keydown', handleKeyDown);
@@ -90,8 +74,8 @@ const SpecialMenu = () => {
       <div className="app__specialMenu-menu_items  flex__center">
         <p className="app__specialMenu-menu_heading">Coffee</p>
         <div className="app__specialMenu_menu_items">
-          {data.coffees.map((coffee, index) => (
-            <MenuItem key={coffee.title + index} title={coffee.title} price={coffee.price} tags={coffee.tags} />
+          {data.coffees.map((coffee) => (
+            <MenuItem key={coffee.title} title={coffee.title} price={coffee.price} tags={coffee.tags} />
           ))}
         </div>
       </div>
@@ -112,15 +96,15 @@ const SpecialMenu = () => {
       <div className="app__specialMenu-menu_cocktails  flex__center">
         <p className="app__specialMenu-menu_heading">Dessert</p>
         <div className="app__specialMenu_menu_items">
-          {data.desserts.map((dessert, index) => (
-            <MenuItem key={dessert.title + index} title={dessert.title} price={dessert.price} tags={dessert.tags} />
+          {data.desserts.map((dessert) => (
+            <MenuItem key={dessert.title} title={dessert.title} price={dessert.price} tags={dessert.tags} />
           ))}
         </div>
       </div>
     </div>
     
     <div className='menu-seemore section__padding'>
-      <div style={{ marginTop: 15 }}>
+      <div className="menu-seemore-button-wrapper">
         <button
           type="button"
           ref={viewMoreButtonRef}
@@ -155,8 +139,8 @@ const SpecialMenu = () => {
             <div className="app__specialMenu-menu_drinks  flex__center">
               <p className="app__specialMenu-menu_heading2">Drinks</p>
               <div className="app__specialMenu_menu_items2">
-                {data.drinks.map((drink, index) => (
-                  <MenuItem key={drink.title + index} title={drink.title} price={drink.price} tags={drink.tags} />
+                {data.drinks.map((drink) => (
+                  <MenuItem key={drink.title} title={drink.title} price={drink.price} tags={drink.tags} />
                 ))}
               </div>
             </div>
@@ -164,8 +148,8 @@ const SpecialMenu = () => {
             <div className="app__specialMenu-menu_food  flex__center">
               <p className="app__specialMenu-menu_heading2">Food</p>
               <div className="app__specialMenu_menu_items2">
-                {data.food.map((food, index) => (
-                  <MenuItem key={food.title + index} title={food.title} price={food.price} tags={food.tags} />
+                {data.food.map((food) => (
+                  <MenuItem key={food.title} title={food.title} price={food.price} tags={food.tags} />
                 ))}
               </div>
             </div>

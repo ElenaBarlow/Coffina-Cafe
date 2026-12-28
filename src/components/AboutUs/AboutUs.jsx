@@ -93,7 +93,6 @@ const About = () => {
         preload='metadata'
         playsInline
         loop
-        controls={false}
         muted
         autoPlay={!prefersReducedMotion}
         onPlay={() => setPlayVideo(true)}
@@ -109,8 +108,6 @@ const About = () => {
               from the biggest coffee bean farms in Brazil to the smallest remote village in Yemen.
             </p>
           </div>
-
-          <div />
 
           <button
             type='button'

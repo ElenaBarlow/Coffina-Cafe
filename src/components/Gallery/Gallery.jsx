@@ -5,11 +5,13 @@ import images from '../../assets/images';
 import { cafeInfo } from '../../content';
 import './Gallery.css';
 
+const galleryImageSizes = '(max-width: 650px) 240px, (min-width: 2000px) 400px, 301px';
+
 const galleryImages = [
   {
     src: images.gallery01600,
     srcSet: `${images.gallery01480} 480w, ${images.gallery01600} 600w, ${images.gallery01800} 800w`,
-    sizes: '(max-width: 650px) 240px, (min-width: 2000px) 400px, 301px',
+    sizes: galleryImageSizes,
     width: 600,
     height: 900,
     alt: 'Coffee with cocoa beside nut cake',
@@ -17,7 +19,7 @@ const galleryImages = [
   {
     src: images.gallery02960,
     srcSet: `${images.gallery02480} 480w, ${images.gallery02960} 960w, ${images.gallery021600} 1600w`,
-    sizes: '(max-width: 650px) 240px, (min-width: 2000px) 400px, 301px',
+    sizes: galleryImageSizes,
     width: 960,
     height: 640,
     alt: 'Cake with cream and a strawberry beside coffee',
@@ -25,7 +27,7 @@ const galleryImages = [
   {
     src: images.gallery03960,
     srcSet: `${images.gallery03480} 480w, ${images.gallery03960} 960w, ${images.gallery031600} 1600w`,
-    sizes: '(max-width: 650px) 240px, (min-width: 2000px) 400px, 301px',
+    sizes: galleryImageSizes,
     width: 960,
     height: 639,
     alt: 'Latte and iced pastry on a cafe table',
@@ -33,7 +35,7 @@ const galleryImages = [
   {
     src: images.gallery04960,
     srcSet: `${images.gallery04480} 480w, ${images.gallery04960} 960w, ${images.gallery041600} 1600w`,
-    sizes: '(max-width: 650px) 240px, (min-width: 2000px) 400px, 301px',
+    sizes: galleryImageSizes,
     width: 960,
     height: 640,
     alt: 'Granola, berries, cake, and coffee on a cafe table',
@@ -58,7 +60,7 @@ const Gallery = () => {
       <div className="app__gallery-content">
         <SubHeading title="Instagram" />
         <h2 className="headtext__cormorant" id="gallery-heading">Photo Gallery</h2>
-        <p className="p__opensans" style={{ color: '#AAAAAA', marginTop: '2rem' }}>Here are some pictures from social media our customers tagged us in!</p>
+        <p className="p__opensans app__gallery-description">Here are some pictures from social media our customers tagged us in!</p>
       
       </div>
       <div className="app__gallery-images">

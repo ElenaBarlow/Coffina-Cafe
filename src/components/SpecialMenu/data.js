@@ -7,7 +7,7 @@ const coffees = [
   {
     title: 'Turkish Coffee',
     price: '$5.00',
-    tags: 'Brazil | Dark',
+    tags: 'Turkey | Dark',
   },
   {
     title: 'Latte',

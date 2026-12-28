@@ -1,8 +1,5 @@
-import React from 'react';
-import images from '../../assets/images';
+import images, { wrapperImageSizes } from '../../assets/images';
 import './Founder.css';
-
-const wrapperImageSizes = '(max-width: 450px) calc(80vw - 32px), (max-width: 650px) calc(100vw - 40px), (max-width: 850px) calc(100vw - 80px), (max-width: 1150px) calc(100vw - 120px), 38vw';
 
 const Founder = () => (
   <section className="app__bg app__wrapper section__padding" id='founder' aria-labelledby="founder-heading">

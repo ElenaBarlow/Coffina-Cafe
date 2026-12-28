@@ -1,4 +1,3 @@
-import bg from '../assets/bg.webp';
 import founderman560 from '../assets/founderman-560.webp';
 import founderman612 from '../assets/founderman-612.webp';
 import gallery01480 from '../assets/gallery01-480.webp';
@@ -25,8 +24,9 @@ import welcome2060 from '../assets/welcome-2060.webp';
 import quote from '../assets/quote.png';
 import coffinaLockup from '../assets/coffina-lockup.svg';
 
+export const wrapperImageSizes = '(max-width: 450px) calc(80vw - 32px), (max-width: 650px) calc(100vw - 40px), (max-width: 850px) calc(100vw - 80px), (max-width: 1150px) calc(100vw - 120px), 38vw';
+
 export default {
-  bg,
   founderman560,
   founderman612,
   gallery01480,

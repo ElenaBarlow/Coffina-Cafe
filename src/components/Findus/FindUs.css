@@ -1,3 +1,16 @@
+#find-us-heading {
+  margin-bottom: 3rem;
+}
+
+.find-us-hours-heading {
+  color: var(--color-golden);
+  margin: 2rem 0;
+}
+
+.map-button {
+  margin-top: 2rem;
+}
+
 .lemonade-container {
   position: relative;
 }
