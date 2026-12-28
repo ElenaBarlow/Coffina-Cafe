@@ -60,8 +60,8 @@ html {
 .custom__button {
   background-color: var(--color-crimson);
     color: var(--color-black);
-    font-family: coffeeFont;
-    font-weight: 700;
+    font-family: var(--font-display);
+    font-weight: 600;
     letter-spacing: 0.04em;
     line-height: 2.8rem;
     font-size: 1.7rem;
@@ -73,9 +73,9 @@ html {
 }
 
 .p__cormorant {
-  font-family: coffeeFont;
+  font-family: var(--font-display);
   color: var(--color-white);
-  font-weight: 700;
+  font-weight: 600;
   letter-spacing: 0.04em;
   text-transform: capitalize;
   font-feature-settings: 'tnum' on, 'lnum' on;
@@ -84,7 +84,7 @@ html {
 }
 
 .p__opensans {
-  font-family: coffeeFont;
+  font-family: var(--font-body);
   color: var(--color-white);
   font-weight: 600;
   letter-spacing: 0.04em;
@@ -93,8 +93,9 @@ html {
 }
 
 .headtext__cormorant {
-  font-family: coffeeFont;
+  font-family: var(--font-display);
   color: var(--color-golden);
+  font-weight: 500;
   font-size: 6.4rem;
   line-height: 8.3rem;
   letter-spacing: 0.04em;

@@ -19,7 +19,7 @@
 }
 
 .app__specialMenu-menu_heading {
-  font-family: var(--font-base);
+  font-family: var(--font-display);
   font-weight: 600;
   font-size: 4.5rem;
   line-height: 5.8rem;
@@ -89,7 +89,7 @@
 } 
 
 .app__specialMenu-menu_heading2 {
-  font-family: var(--font-base);
+  font-family: var(--font-display);
   font-weight: 600;
   font-size: 4rem;
   margin-top: 2rem;
