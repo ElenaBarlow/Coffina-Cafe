@@ -25,7 +25,7 @@ const SpecialMenu = () => {
     }
 
     wasOpenRef.current = true;
-    overlayRef.current?.focus({ preventScroll: true });
+    closeButtonRef.current?.focus({ preventScroll: true });
 
     const scrollBarWidth = window.innerWidth - document.documentElement.clientWidth;
     const originalOverflow = document.body.style.overflow;
@@ -42,12 +42,20 @@ const SpecialMenu = () => {
         return;
       }
 
-      if (event.key !== 'Tab') return;
-
       const overlay = overlayRef.current;
       if (!overlay) return;
 
-      const focusable = [overlay, ...Array.from(overlay.querySelectorAll(focusableSelector))];
+      if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+        event.preventDefault();
+        overlay.scrollBy({ top: event.key === 'ArrowDown' ? 40 : -40, behavior: 'auto' });
+        return;
+      }
+
+      if (event.key !== 'Tab') return;
+
+      if (!overlay) return;
+
+      const focusable = Array.from(overlay.querySelectorAll(focusableSelector));
       if (!focusable.length) return;
 
       const first = focusable[0];
@@ -132,7 +140,6 @@ const SpecialMenu = () => {
           role="dialog"
           aria-modal="true"
           aria-label="Full menu"
-          tabIndex={0}
         >
           <button
             type="button"

@@ -117,7 +117,6 @@ const About = () => {
             className='app__video-overlay_circle flex__center'
             onClick={handleVideo}
             aria-label={playVideo ? 'Pause background video' : 'Play background video'}
-            aria-pressed={playVideo}
           >
             {playVideo
               ? <BsPauseFill color='#fff' fontSize={30} aria-hidden='true' />

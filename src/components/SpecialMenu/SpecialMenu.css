@@ -78,12 +78,9 @@
   flex-direction: column;
   z-index: 5; 
   overflow-y: auto;
+  scroll-behavior: auto;
   padding: 0 6rem;
 } 
-
-.menu-seemore_overlay:focus {
-  outline: none;
-}
 
 .menu-seemore_close {
   position: fixed;
@@ -117,8 +114,8 @@
   font-family: var(--font-display);
   font-weight: 600;
   font-size: 4rem;
-  margin-top: 2rem;
-  line-height: 3.05rem;
+  margin-top: 0.65rem;
+  line-height: 4.4rem;
   letter-spacing: 0.04em;
   color: var(--color-white);
 }

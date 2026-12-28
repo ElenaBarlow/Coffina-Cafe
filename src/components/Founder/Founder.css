@@ -38,8 +38,8 @@
     font-family: var(--font-display);
     font-weight: 400;
     font-size: 6rem;
-    margin-bottom: 0.6em;
-    line-height: 4.1rem;
+    margin-bottom: 1.1rem;
+    line-height: 6.6rem;
     letter-spacing: 0.04em;
     text-transform: capitalize;
     color: var(--color-golden);
