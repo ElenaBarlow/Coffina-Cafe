@@ -2,8 +2,9 @@ import React from 'react';
 import { BsFillPlayFill, BsPauseFill } from 'react-icons/bs';
 import './AboutUs.css';
 
-const videoSrc = '/media/meal.mp4';
-const videoPoster = '/media/meal-poster.webp';
+const baseUrl = import.meta.env.BASE_URL;
+const videoSrc = `${baseUrl}media/meal.mp4`;
+const videoPoster = `${baseUrl}media/meal-poster.webp`;
 
 const About = () => {
   const [playVideo, setPlayVideo] = React.useState(false);
@@ -85,7 +86,7 @@ const About = () => {
   };
 
   return (
-    <div className='app__video' ref={containerRef}>
+    <section className='app__video' ref={containerRef} aria-labelledby='about-heading'>
       <video
         ref={vidRef}
         poster={videoPoster}
@@ -102,7 +103,7 @@ const About = () => {
       <div className='app__video-overlay flex__center' id='about'>
         <div className='app__aboutus-content flex__center'>
           <div className='app__aboutus-content_about'>
-            <h1 className='headtext__cormorant'>About Us</h1>
+            <h2 className='headtext__cormorant' id='about-heading'>About Us</h2>
             <p className='p__opensans'>
               Opening in 2026, Coffina Cafe is an energetic, vibrant coffee shop. We specialise in importing coffee from every corner of the world -
               from the biggest coffee bean farms in Brazil to the smallest remote village in Yemen.
@@ -111,17 +112,20 @@ const About = () => {
 
           <div />
 
-          <div
+          <button
+            type='button'
             className='app__video-overlay_circle flex__center'
             onClick={handleVideo}
+            aria-label={playVideo ? 'Pause background video' : 'Play background video'}
+            aria-pressed={playVideo}
           >
             {playVideo
-              ? <BsPauseFill color='#fff' fontSize={30} />
-              : <BsFillPlayFill color='#fff' fontSize={30} />}
-          </div>
+              ? <BsPauseFill color='#fff' fontSize={30} aria-hidden='true' />
+              : <BsFillPlayFill color='#fff' fontSize={30} aria-hidden='true' />}
+          </button>
         </div>
       </div>
-    </div>
+    </section>
   );
 };
 

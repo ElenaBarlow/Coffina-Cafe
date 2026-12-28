@@ -20,7 +20,7 @@
   margin-bottom: 10rem;
 } 
 
-.app__aboutus-content_about h1 {
+.app__aboutus-content_about h2 {
   text-align: center;
   margin-bottom: 5rem;
 } 
@@ -30,13 +30,16 @@
   text-align: center; 
   line-height: 2.3em;
   font-size: 1.8em; 
-  letter-spacing: 0.2em;
+  letter-spacing: 0.04em;
 } 
 
 
 .app__video-overlay_circle {
     width: 10rem;
     height: 10rem;
+    padding: 0;
+    color: var(--color-white);
+    background: transparent;
     border-radius: 50%;
     border: 0.1rem solid var(--color-golden);
     cursor: pointer;
@@ -53,7 +56,7 @@
 }
 
 @media screen and (max-width: 1150px) {
-  .app__aboutus-content_about h1 {
+  .app__aboutus-content_about h2 {
     font-size: 10rem;
     line-height: 8.7rem;
 } 
@@ -63,7 +66,7 @@
   text-align: center; 
   line-height: 2.3em;
   font-size: 1em; 
-  letter-spacing: 0.1em;
+  letter-spacing: 0.04em;
 } 
 
 .app__video-overlay_circle {
@@ -81,7 +84,7 @@
   text-align: center; 
   line-height: 2.3em;
   font-size: 1.5em; 
-  letter-spacing: 0.1em;
+  letter-spacing: 0.04em;
 } 
 
 .app__video-overlay_circle {
@@ -96,7 +99,7 @@
 }
 
 @media screen and (max-width: 650px) {
-  .app__aboutus-content_about h1 {
+  .app__aboutus-content_about h2 {
       font-size: 7rem;
       line-height: 8.7rem;
   } 
@@ -106,7 +109,7 @@
     text-align: center; 
     line-height: 2.3rem;
     font-size: 1.3rem; 
-    letter-spacing: 0.1rem;
+    letter-spacing: 0.04em;
   } 
 
   .app__video-overlay_circle {

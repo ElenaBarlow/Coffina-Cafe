@@ -63,6 +63,11 @@
 @media screen and (max-width: 650px) {
     .app__founder-content_quote p {
         font-size: 1.8rem;
+        line-height: 2.8rem;
+    }
+
+    .app__founder-sign p:last-child {
+        line-height: 3.6rem;
     }
 }
 
@@ -74,6 +79,7 @@
 
     .app__wrapper_img img {
         width: 80%;
-        height: 40rem;
+        height: auto;
+        object-fit: cover;
     }
 }

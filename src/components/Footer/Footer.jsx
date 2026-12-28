@@ -6,13 +6,13 @@ import { cafeInfo } from '../../content';
 import './Footer.css';
 
 const Footer = () => (
-  <div className="app__footer section__padding">
+  <footer className="app__footer section__padding">
     <FooterOverlay />
     <Newsletter />
 
     <div className="app__footer-links">
       <div className="app__footer-links_contact" id='contact'>
-        <h1 className="app__footer-headtext">Contact Us</h1>
+        <h2 className="app__footer-headtext">Contact Us</h2>
         <p className="p__opensans">{cafeInfo.address}</p>
         <p className="p__opensans">{cafeInfo.phone}</p>
       </div>
@@ -33,7 +33,7 @@ const Footer = () => (
       </div>
 
       <div className="app__footer-links_work">
-        <h1 className="app__footer-headtext">Working Hours</h1>
+        <h2 className="app__footer-headtext">Working Hours</h2>
         {cafeInfo.hours.map((hours) => (
           <p className="p__opensans" key={hours}>{hours}</p>
         ))}
@@ -44,7 +44,7 @@ const Footer = () => (
       <p className="p__opensans">2026 Coffina. All Rights reserved.</p>
     </div>
 
-  </div>
+  </footer>
 );
 
 export default Footer;

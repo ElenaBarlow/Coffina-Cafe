@@ -9,10 +9,10 @@ const FindUs = () => {
   const mapUrl = `https://www.google.com/maps?q=${encodeURIComponent(cafeInfo.address)}&output=embed`;
 
   return( 
-    <div className="app__bg app__wrapper section__padding lemonade-container">
+    <section className="app__bg app__wrapper section__padding lemonade-container" aria-labelledby="find-us-heading">
       <div className="app__wrapper_info">
         <SubHeading title="Contact" />
-        <h1 className="headtext__cormorant" style={{ marginBottom: '3rem' }}>Find Us</h1>
+        <h2 className="headtext__cormorant" id="find-us-heading" style={{ marginBottom: '3rem' }}>Find Us</h2>
         <div className="app__wrapper-content">
           <p className="p__opensans">{cafeInfo.address}</p>
           <p className="p__cormorant" style={{ color: '#DCCA87', margin: '2rem 0' }}>Opening Hours</p>
@@ -51,7 +51,7 @@ const FindUs = () => {
           />
         )}
       </div>
-    </div>
+    </section>
   )
 };
 

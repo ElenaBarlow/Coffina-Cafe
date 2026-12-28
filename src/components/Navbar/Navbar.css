@@ -63,9 +63,16 @@
     background: var(--color-grey);
 }
 
-.hamburger-icon{
+.hamburger-button {
+  display: flex;
+  align-items: center;
+  align-self: flex-start;
+  margin-top: 1rem;
+  padding: 0;
+  color: var(--color-white);
+  background: transparent;
+  border: none;
   cursor: pointer;
-    margin-top: 1rem;
 }
 
 .app__navbar-smallscreen {
@@ -88,8 +95,14 @@
 }
 
 .app__navbar-smallscreen_overlay .overlay__close {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
     font-size: 3rem;
     color: var(--color-golden);
+    background: transparent;
+    border: none;
     cursor: pointer;
     position: absolute;
     top: 2rem;

@@ -40,7 +40,7 @@ const Newsletter = () => {
     <div className="app__newsletter">
       <div className="app__newsletter-heading">
         <SubHeading title={strings.eyebrow} />
-        <h1 className="headtext__cormorant">{strings.heading}</h1>
+        <h2 className="headtext__cormorant">{strings.heading}</h2>
         <p className="p__opensans">{strings.description}</p>
       </div>
 
@@ -67,7 +67,7 @@ const Newsletter = () => {
               aria-describedby={error ? 'newsletter-email-error' : undefined}
             />
             {error && (
-              <p className="app__newsletter-error" id="newsletter-email-error">
+              <p className="app__newsletter-error" id="newsletter-email-error" role="alert">
                 {error}
               </p>
             )}

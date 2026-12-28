@@ -12,13 +12,16 @@ import Footer from './components/Footer/Footer';
 
 const App = () => (
   <div>
+    <a className="skip-link" href="#main-content">Skip to main content</a>
     <Navbar />
-    <Header />
-    <SpecialMenu />
-    <Founder />
-    <AboutUs />
-    <Gallery />
-    <FindUs />
+    <main id="main-content" tabIndex={-1}>
+      <Header />
+      <SpecialMenu />
+      <Founder />
+      <AboutUs />
+      <Gallery />
+      <FindUs />
+    </main>
     <Footer />
   </div>
 );

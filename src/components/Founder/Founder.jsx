@@ -5,7 +5,7 @@ import './Founder.css';
 const wrapperImageSizes = '(max-width: 450px) calc(80vw - 32px), (max-width: 650px) calc(100vw - 40px), (max-width: 850px) calc(100vw - 80px), (max-width: 1150px) calc(100vw - 120px), 38vw';
 
 const Founder = () => (
-  <div className="app__bg app__wrapper section__padding" id='founder'>
+  <section className="app__bg app__wrapper section__padding" id='founder' aria-labelledby="founder-heading">
     <div className="app__wrapper_img app__wrapper_img-reverse">
       <img
         src={images.founderman612}
@@ -20,7 +20,7 @@ const Founder = () => (
     </div>
     <div className="app__wrapper_info">
 
-      <h1 className="headtext__cormorant">It all started with a cup of coffee and a dream</h1>
+      <h2 className="headtext__cormorant" id="founder-heading">It all started with a cup of coffee and a dream</h2>
 
       <div className="app__founder-content">
         <div className="app__founder-content_quote">
@@ -36,7 +36,7 @@ const Founder = () => (
         
       </div>
     </div>
-  </div>
+  </section>
 );
 
 export default Founder;
