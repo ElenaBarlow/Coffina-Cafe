@@ -34,6 +34,10 @@
     text-wrap: balance;
 }
 
+.app__footer-links_logo > p {
+    text-wrap: balance;
+}
+
 .app__footer-links_logo img:first-child {
     width: 21rem;
     margin-bottom: 0.75rem;

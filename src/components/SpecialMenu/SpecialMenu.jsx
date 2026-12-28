@@ -1,5 +1,5 @@
 import React from 'react';
-import { MdOutlineRestaurantMenu } from 'react-icons/md';
+import { MdClose } from 'react-icons/md';
 import SubHeading from '../SubHeading/SubHeading';
 import MenuItem from '../SpecialMenu/Menuitems/MenuItem'
 import data from '../SpecialMenu/data';
@@ -44,8 +44,16 @@ const SpecialMenu = () => {
         <button type="button" className="custom__button" onClick={() => setToggleMenu(true)}>View More</button>
       </div>
       {toggleMenu && (
+          <>
+          <button
+            type="button"
+            className="menu-seemore_close"
+            onClick={() => setToggleMenu(false)}
+            aria-label="Close full menu"
+          >
+            <MdClose fontSize={24} aria-hidden="true" />
+          </button>
           <div className="menu-seemore_overlay flex__center slide-bottom">
-          <MdOutlineRestaurantMenu fontSize={48} className="overlay__close" onClick={() => setToggleMenu(false)} />
             <div className="menu-seemore-menu">
               <div className="app__specialMenu-menu_drinks  flex__center">
               <p className="app__specialMenu-menu_heading2">Drinks</p>
@@ -68,6 +76,7 @@ const SpecialMenu = () => {
             </div>
            </div>
           </div>
+          </>
         )}
     </div>
   </div> 
