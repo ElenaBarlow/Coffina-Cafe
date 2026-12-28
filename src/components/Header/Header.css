@@ -1,5 +1,6 @@
 .header-container {
     background-color: var(--color-black);
+    padding-top: calc(var(--navbar-height) + 4rem);
 }
 
 
@@ -8,6 +9,7 @@
     color: var(--color-golden);
     font-weight: 500;
     letter-spacing: 0.04em;
+    text-wrap: balance;
     text-transform: capitalize;
     line-height: 11.7rem;
     font-size: 9rem;
@@ -30,6 +32,12 @@
         font-size: 18rem;
         line-height: 21rem;
     } 
+}
+
+@media screen and (min-width: 1151px) {
+    .header-h1 {
+        width: calc(100% + 1rem);
+    }
 }
 
 @media screen and (max-width: 1150px) {

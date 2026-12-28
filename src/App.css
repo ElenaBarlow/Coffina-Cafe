@@ -6,6 +6,15 @@ html {
   padding: 4rem 6rem;
 }
 
+#home,
+#menu,
+#founder,
+#about,
+#gallery,
+#contact {
+  scroll-margin-top: calc(var(--navbar-height) + 1rem);
+}
+
 .flex__center {
   display: flex;
   justify-content: center;
@@ -165,10 +174,6 @@ html {
 }
 
 @media screen and (max-width: 450px) {
-  .p__opensans {
-    font-size: 1.2rem;
-  }
-
   .p__cormorant {
     font-size: 1.9rem;
   }
