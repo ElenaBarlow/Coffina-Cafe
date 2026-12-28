@@ -9,11 +9,16 @@
        
 }
 
-.coffina-logo {
-    width: auto;
-    height: 10rem;
+.navbar-logo-link {
     display: flex;
     align-items: center;
+    cursor: pointer;
+}
+
+.coffina-logo {
+    width: 24rem;
+    height: auto;
+    display: block;
     margin-left: 2rem;
   }
   

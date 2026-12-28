@@ -23,7 +23,7 @@ import welcome1220 from '../assets/welcome-1220.webp';
 import welcome1530 from '../assets/welcome-1530.webp';
 import welcome2060 from '../assets/welcome-2060.webp';
 import quote from '../assets/quote.png';
-import coffina from '../assets/coffina.png';
+import coffinaLockup from '../assets/coffina-lockup.svg';
 
 export default {
   bg,
@@ -51,5 +51,5 @@ export default {
   welcome1530,
   welcome2060,
   quote,
-  coffina,
+  coffinaLockup,
 };

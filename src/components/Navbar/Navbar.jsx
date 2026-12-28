@@ -75,9 +75,9 @@ const Navbar = () => {
 
   return (
     <nav className="navbar" aria-label="Primary">
-     <span >
-       <img className='coffina-logo' src={images.coffina} alt="Coffina Cafe" width={246} height={231} decoding="async" />
-      </span> 
+     <a href="#home" className="navbar-logo-link">
+       <img className='coffina-logo' src={images.coffinaLockup} alt="Coffina Cafe" width={396} height={100} decoding="async" />
+      </a>
       <ul className="navbar-links">
         <li><a href="#home">Home</a></li>
         <li><a href="#menu">Menu</a></li>
