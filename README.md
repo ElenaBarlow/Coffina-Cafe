@@ -7,7 +7,7 @@ A responsive cafe website built with React and Vite.
 - React 18
 - Vite 8 with `@vitejs/plugin-react`
 - React Icons
-- Plain CSS, including a local `@font-face` typeface and Google Fonts
+- Plain CSS, with one Google Fonts stylesheet in `index.html`: Cormorant Upright for display text and Open Sans for body text. There are no local font files.
 
 ## Requirements
 
