@@ -104,7 +104,7 @@ const About = () => {
           <div className='app__aboutus-content_about'>
             <h2 className='headtext__cormorant' id='about-heading'>About Us</h2>
             <p className='p__opensans'>
-              Opening in 2026, Coffina Cafe is an energetic, vibrant coffee shop. We specialise in importing coffee from every corner of the world -
+              Opening in 2027, Coffina Cafe is an energetic, vibrant coffee shop. We specialise in importing coffee from every corner of the world -
               from the biggest coffee bean farms in Brazil to the smallest remote village in Yemen.
             </p>
           </div>

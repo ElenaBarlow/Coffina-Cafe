@@ -42,7 +42,7 @@ const Footer = () => (
     </div>
 
     <div className="footer__copyright">
-      <p className="p__opensans">2026 Coffina. All Rights reserved.</p>
+      <p className="p__opensans">2027 Coffina. All Rights reserved.</p>
     </div>
 
   </footer>
